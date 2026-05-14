@@ -1,0 +1,112 @@
+[09-Jul-2025 07:39:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/onyxlqws/pms.onyxial.com/config/app.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/onyxlqws/pms.onyxial.com/config/app.php on line 38
+[09-Jul-2025 07:39:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/onyxlqws/pms.onyxial.com/config/app.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/onyxlqws/pms.onyxial.com/config/app.php on line 38
+[09-Jul-2025 07:39:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/onyxlqws/pms.onyxial.com/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/onyxlqws/pms.onyxial.com/config/database.php on line 18
+[09-Jul-2025 07:39:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/onyxlqws/pms.onyxial.com/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/onyxlqws/pms.onyxial.com/config/database.php on line 18
+[14-Apr-2026 06:12:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/onyxlqws/pms.onyxial.com/config/app.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/onyxlqws/pms.onyxial.com/config/app.php on line 38
+[14-Apr-2026 06:12:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/onyxlqws/pms.onyxial.com/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/onyxlqws/pms.onyxial.com/config/mail.php on line 16
+[14-Apr-2026 13:22:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/onyxlqws/pms.onyxial.com/config/app.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/onyxlqws/pms.onyxial.com/config/app.php on line 38
+[14-Apr-2026 13:22:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/onyxlqws/pms.onyxial.com/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/onyxlqws/pms.onyxial.com/config/mail.php on line 16
+[15-Apr-2026 09:39:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/onyxlqws/pms.onyxial.com/config/app.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/onyxlqws/pms.onyxial.com/config/app.php on line 38
+[15-Apr-2026 09:39:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/onyxlqws/pms.onyxial.com/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/onyxlqws/pms.onyxial.com/config/mail.php on line 16
+[17-Apr-2026 03:15:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/onyxlqws/pms.onyxial.com/config/app.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/onyxlqws/pms.onyxial.com/config/app.php on line 38
+[17-Apr-2026 03:15:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/onyxlqws/pms.onyxial.com/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/onyxlqws/pms.onyxial.com/config/mail.php on line 16
+[18-Apr-2026 15:19:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/onyxlqws/pms.onyxial.com/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/onyxlqws/pms.onyxial.com/config/database.php on line 18
+[18-Apr-2026 15:19:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/onyxlqws/pms.onyxial.com/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/onyxlqws/pms.onyxial.com/config/mail.php on line 16
+[23-Apr-2026 05:49:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/onyxlqws/pms.onyxial.com/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/onyxlqws/pms.onyxial.com/config/mail.php on line 16
+[23-Apr-2026 05:49:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/onyxlqws/pms.onyxial.com/config/app.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/onyxlqws/pms.onyxial.com/config/app.php on line 38
+[23-Apr-2026 05:49:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/onyxlqws/pms.onyxial.com/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/onyxlqws/pms.onyxial.com/config/database.php on line 18
+[23-Apr-2026 05:49:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/onyxlqws/pms.onyxial.com/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/onyxlqws/pms.onyxial.com/config/services.php on line 18
+[23-Apr-2026 21:02:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/onyxlqws/pms.onyxial.com/config/app.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/onyxlqws/pms.onyxial.com/config/app.php on line 38
+[23-Apr-2026 21:02:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/onyxlqws/pms.onyxial.com/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/onyxlqws/pms.onyxial.com/config/mail.php on line 16
+[23-Apr-2026 21:02:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/onyxlqws/pms.onyxial.com/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/onyxlqws/pms.onyxial.com/config/database.php on line 18
+[23-Apr-2026 21:02:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/onyxlqws/pms.onyxial.com/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/onyxlqws/pms.onyxial.com/config/services.php on line 18
+[23-Apr-2026 23:21:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/onyxlqws/pms.onyxial.com/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/onyxlqws/pms.onyxial.com/config/database.php on line 18
+[23-Apr-2026 23:21:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/onyxlqws/pms.onyxial.com/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/onyxlqws/pms.onyxial.com/config/services.php on line 18
+[23-Apr-2026 23:21:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/onyxlqws/pms.onyxial.com/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/onyxlqws/pms.onyxial.com/config/mail.php on line 16
+[23-Apr-2026 23:21:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/onyxlqws/pms.onyxial.com/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/onyxlqws/pms.onyxial.com/config/services.php on line 18
+[23-Apr-2026 23:21:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/onyxlqws/pms.onyxial.com/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/onyxlqws/pms.onyxial.com/config/mail.php on line 16
+[23-Apr-2026 23:21:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/onyxlqws/pms.onyxial.com/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/onyxlqws/pms.onyxial.com/config/database.php on line 18

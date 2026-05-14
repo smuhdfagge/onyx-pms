@@ -1,0 +1,84 @@
+[19-Jun-2025 14:37:10 UTC] PHP Fatal error:  Uncaught Error: Class "Eloquent" not found in /home/onyxlqws/pms.onyxial.com/_ide_helper_models.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/onyxlqws/pms.onyxial.com/_ide_helper_models.php on line 36
+[19-Jun-2025 14:37:11 UTC] PHP Fatal error:  Cannot redeclare class Barryvdh\DomPDF\Facade\Pdf (previously declared in /home/onyxlqws/pms.onyxial.com/_ide_helper.php:19152) in /home/onyxlqws/pms.onyxial.com/_ide_helper.php on line 19308
+[19-Jun-2025 14:37:32 UTC] Home directory set to: /home/onyxlqws
+[19-Jun-2025 14:37:32 UTC] Binary directory: /home/onyxlqws/bin, Manager path: /home/onyxlqws/bin/ssl-manager
+[19-Jun-2025 14:37:32 UTC] API Base URL: https://externalautossl.service.spaceship.com/api/v1/externalautossl/user
+[19-Jun-2025 14:37:32 UTC] Download URL: https://ssl-manager.s3.amazonaws.com/bin/ssl-manager
+[19-Jun-2025 14:37:32 UTC] Fetching manager info.
+[19-Jun-2025 14:37:32 UTC] Running command: /home/onyxlqws/bin/ssl-manager info 2>/dev/null
+[19-Jun-2025 14:37:32 UTC] Manager info: Control panel credentials found
+Vendor credentials found
+Manager is ready
+
+[30-Jun-2025 23:00:15 UTC] PHP Deprecated:  Constant E_STRICT is deprecated in /home/onyxlqws/pms.onyxial.com/vendor/dompdf/dompdf/src/Helpers.php on line 582
+[30-Jun-2025 23:05:08 UTC] PHP Deprecated:  Constant E_STRICT is deprecated in /home/onyxlqws/pms.onyxial.com/vendor/dompdf/dompdf/src/Helpers.php on line 582
+[07-Jul-2025 02:40:42 UTC] PHP Fatal error:  Cannot redeclare class Barryvdh\DomPDF\Facade\Pdf (previously declared in /home/onyxlqws/pms.onyxial.com/_ide_helper.php:19152) in /home/onyxlqws/pms.onyxial.com/_ide_helper.php on line 19308
+[07-Jul-2025 02:40:57 UTC] PHP Fatal error:  Uncaught Error: Class "Eloquent" not found in /home/onyxlqws/pms.onyxial.com/_ide_helper_models.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/onyxlqws/pms.onyxial.com/_ide_helper_models.php on line 36
+[07-Jul-2025 02:41:14 UTC] PHP Warning:  Undefined array key "argc" in /home/onyxlqws/pms.onyxial.com/load_font.php on line 56
+[07-Jul-2025 02:41:14 UTC] PHP Warning:  Undefined array key "argv" in /home/onyxlqws/pms.onyxial.com/load_font.php on line 28
+[07-Jul-2025 02:41:14 UTC] PHP Warning:  Trying to access array offset on null in /home/onyxlqws/pms.onyxial.com/load_font.php on line 28
+[07-Jul-2025 02:41:14 UTC] PHP Warning:  Undefined array key "argc" in /home/onyxlqws/pms.onyxial.com/load_font.php on line 56
+[07-Jul-2025 02:41:14 UTC] PHP Warning:  Undefined array key "argv" in /home/onyxlqws/pms.onyxial.com/load_font.php on line 28
+[07-Jul-2025 02:41:14 UTC] PHP Warning:  Trying to access array offset on null in /home/onyxlqws/pms.onyxial.com/load_font.php on line 28
+[07-Jul-2025 02:41:16 UTC] Home directory set to: /home/onyxlqws
+[07-Jul-2025 02:41:16 UTC] Binary directory: /home/onyxlqws/bin, Manager path: /home/onyxlqws/bin/ssl-manager
+[07-Jul-2025 02:41:16 UTC] API Base URL: https://externalautossl.service.spaceship.com/api/v1/externalautossl/user
+[07-Jul-2025 02:41:16 UTC] Download URL: https://ssl-manager.s3.amazonaws.com/bin/ssl-manager
+[07-Jul-2025 02:41:16 UTC] Fetching manager info.
+[07-Jul-2025 02:41:16 UTC] Running command: /home/onyxlqws/bin/ssl-manager info 2>/dev/null
+[07-Jul-2025 02:41:16 UTC] Manager info: Control panel credentials found
+Vendor credentials found
+Manager is ready
+
+[07-Jul-2025 02:41:17 UTC] Home directory set to: /home/onyxlqws
+[07-Jul-2025 02:41:17 UTC] Binary directory: /home/onyxlqws/bin, Manager path: /home/onyxlqws/bin/ssl-manager
+[07-Jul-2025 02:41:17 UTC] API Base URL: https://externalautossl.service.spaceship.com/api/v1/externalautossl/user
+[07-Jul-2025 02:41:17 UTC] Download URL: https://ssl-manager.s3.amazonaws.com/bin/ssl-manager
+[07-Jul-2025 02:41:17 UTC] Fetching manager info.
+[07-Jul-2025 02:41:17 UTC] Running command: /home/onyxlqws/bin/ssl-manager info 2>/dev/null
+[07-Jul-2025 02:41:17 UTC] Manager info: Control panel credentials found
+Vendor credentials found
+Manager is ready
+
+[04-Aug-2025 23:28:24 UTC] PHP Fatal error:  Uncaught Error: Class "Eloquent" not found in /home/onyxlqws/pms.onyxial.com/_ide_helper_models.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/onyxlqws/pms.onyxial.com/_ide_helper_models.php on line 36
+[05-Aug-2025 06:55:38 UTC] Home directory set to: /home/onyxlqws
+[05-Aug-2025 06:55:38 UTC] Binary directory: /home/onyxlqws/bin, Manager path: /home/onyxlqws/bin/ssl-manager
+[05-Aug-2025 06:55:38 UTC] API Base URL: https://externalautossl.service.spaceship.com/api/v1/externalautossl/user
+[05-Aug-2025 06:55:38 UTC] Download URL: https://ssl-manager.s3.amazonaws.com/bin/ssl-manager
+[05-Aug-2025 06:55:38 UTC] Fetching manager info.
+[05-Aug-2025 06:55:38 UTC] Running command: /home/onyxlqws/bin/ssl-manager info 2>/dev/null
+[05-Aug-2025 06:55:38 UTC] Manager info: Control panel credentials found
+Vendor credentials found
+Manager is ready
+
+[05-Aug-2025 07:00:28 UTC] PHP Warning:  Undefined array key "argc" in /home/onyxlqws/pms.onyxial.com/load_font.php on line 56
+[05-Aug-2025 07:00:28 UTC] PHP Warning:  Undefined array key "argv" in /home/onyxlqws/pms.onyxial.com/load_font.php on line 28
+[05-Aug-2025 07:00:28 UTC] PHP Warning:  Trying to access array offset on null in /home/onyxlqws/pms.onyxial.com/load_font.php on line 28
+[05-Aug-2025 11:01:36 UTC] PHP Fatal error:  Cannot redeclare class Barryvdh\DomPDF\Facade\Pdf (previously declared in /home/onyxlqws/pms.onyxial.com/_ide_helper.php:19152) in /home/onyxlqws/pms.onyxial.com/_ide_helper.php on line 19308
+[26-Sep-2025 10:37:37 UTC] PHP Fatal error:  Cannot redeclare class Barryvdh\DomPDF\Facade\Pdf (previously declared in /home/onyxlqws/pms.onyxial.com/_ide_helper.php:19152) in /home/onyxlqws/pms.onyxial.com/_ide_helper.php on line 19308
+[26-Sep-2025 10:37:37 UTC] PHP Fatal error:  Uncaught Error: Class "Eloquent" not found in /home/onyxlqws/pms.onyxial.com/_ide_helper_models.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/onyxlqws/pms.onyxial.com/_ide_helper_models.php on line 36
+[26-Sep-2025 10:37:38 UTC] PHP Warning:  Undefined array key "argc" in /home/onyxlqws/pms.onyxial.com/load_font.php on line 56
+[26-Sep-2025 10:37:38 UTC] PHP Warning:  Undefined array key "argv" in /home/onyxlqws/pms.onyxial.com/load_font.php on line 28
+[26-Sep-2025 10:37:38 UTC] PHP Warning:  Trying to access array offset on null in /home/onyxlqws/pms.onyxial.com/load_font.php on line 28
+[26-Sep-2025 10:37:40 UTC] Home directory set to: /home/onyxlqws
+[26-Sep-2025 10:37:40 UTC] Binary directory: /home/onyxlqws/bin, Manager path: /home/onyxlqws/bin/ssl-manager
+[26-Sep-2025 10:37:40 UTC] API Base URL: https://externalautossl.service.spaceship.com/api/v1/externalautossl/user
+[26-Sep-2025 10:37:40 UTC] Download URL: https://ssl-manager.s3.amazonaws.com/bin/ssl-manager
+[26-Sep-2025 10:37:40 UTC] Fetching manager info.
+[26-Sep-2025 10:37:40 UTC] Running command: /home/onyxlqws/bin/ssl-manager info 2>/dev/null
+[26-Sep-2025 10:37:40 UTC] Manager info: Control panel credentials found
+Vendor credentials found
+Manager is ready
+
